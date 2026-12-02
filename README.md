@@ -2,6 +2,16 @@
 
 A secure, accessible, responsive, dependency-free PHP/MySQL mental wellness support application designed for shared hosting (InfinityFree, Hostinger, OVH, etc.). No Composer, no build step, no Node runtime — just plain PHP 8.1+ and MySQL.
 
+## Screenshots
+<img width="1235" height="833" alt="Screenshot 2026-12-02 at 7 32 30 PM" src="https://github.com/user-attachments/assets/2bfb0802-1885-40f9-ada9-9239ac50bfe2" />
+<img width="1218" height="833" alt="Screenshot 2026-12-02 at 7 33 23 PM" src="https://github.com/user-attachments/assets/802f9083-2b23-435d-817c-bd6300d0a41a" />
+<img width="1246" height="835" alt="Screenshot 2026-12-02 at 7 33 39 PM" src="https://github.com/user-attachments/assets/2186f64e-2196-4bf7-8ec4-99ec20ac4581" />
+<img width="1205" height="836" alt="Screenshot 2026-12-02 at 7 34 09 PM" src="https://github.com/user-attachments/assets/59d6e6cf-0878-4d1e-8db2-7b0782b00e0f" />
+<img width="1208" height="837" alt="Screenshot 2026-12-02 at 7 34 40 PM" src="https://github.com/user-attachments/assets/627d9b02-51b6-4f76-b661-37f5622415da" />
+<img width="1200" height="832" alt="Screenshot 2026-12-02 at 7 35 21 PM" src="https://github.com/user-attachments/assets/f86c7cdf-86c0-48cb-8e10-fe181c5fb420" />
+<img width="1194" height="835" alt="Screenshot 2026-12-02 at 7 35 51 PM" src="https://github.com/user-attachments/assets/0ef6e79f-f33a-402e-b278-c7f23689f393" />
+
+
 ## What it is
 
 Quietroom is a self-help tool, not a medical service. It offers:

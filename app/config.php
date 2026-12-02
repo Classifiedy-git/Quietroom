@@ -49,7 +49,7 @@ return [
     // ------------------------------------------------------------------
     'APP_NAME'      => 'Quietroom',
     'APP_TAGLINE'   => 'A quiet, private space for mental wellness support',
-    'APP_VERSION'   => '1.2.0',
+    'APP_VERSION'   => '1.3.1',
 
     // ------------------------------------------------------------------
     // Database (InfinityFree example):
@@ -100,6 +100,15 @@ return [
     // into maintenance mode. The crisis page, login and the installer stay
     // reachable so people in crisis can still get help.
     'MAINTENANCE' => in_array(strtolower((string) cfg('MAINTENANCE', '0')), ['1', 'true', 'yes', 'on'], true),
+
+    // ------------------------------------------------------------------
+    // Admin plugins
+    //
+    // Tier A data plugins are always allowed. Tier B code plugins run only
+    // when this flag is enabled; they run with full app access, so admins
+    // opt in deliberately.
+    // ------------------------------------------------------------------
+    'ALLOW_CODE_PLUGINS' => in_array(strtolower((string) cfg('ALLOW_CODE_PLUGINS', '0')), ['1', 'true', 'yes', 'on'], true),
 
     // ------------------------------------------------------------------
     // Optional outbound mail (InfinityFree blocks mail(); use external SMTP)

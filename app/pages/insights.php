@@ -194,7 +194,7 @@ require APP_ROOT . '/app/views/header.php';
     <section class="card">
       <h3><span class="head-icon"><?= icon('sparkle') ?></span>AI weekly summary</h3>
       <p class="small muted">An honest read of the data above, written in plain language, ready to share with your therapist if you want.</p>
-      <button class="btn btn-soft btn-block" id="summary-btn" data-days="<?= $range ?>"><?= icon('sparkle') ?><span>Write my summary</span></button>
+      <button class="btn btn-soft btn-block" id="summary-btn" data-days="<?= $range ?>" data-since="<?= e($since) ?>" data-until="<?= e(date('Y-m-d')) ?>"><?= icon('sparkle') ?><span>Write my summary</span></button>
       <button class="btn btn-soft btn-block mt-2" id="pdf-btn" disabled data-since="<?= e($since) ?>" data-until="<?= e(date('Y-m-d')) ?>"><?= icon('download') ?><span>Save as PDF</span></button>
       <div id="summary-out" class="hidden mt-4"></div>
     </section>

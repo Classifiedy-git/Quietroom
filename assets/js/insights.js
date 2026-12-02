@@ -184,11 +184,17 @@
         doc.setFont('helvetica', 'normal');
         doc.setFontSize(10);
         doc.setTextColor(80, 80, 80);
-        const meta = [
-          ['Prepared for', (window.CLASSY_USER_NAME || 'You')],
-          ['Date range', (document.getElementById('summary-btn') ? document.getElementById('summary-btn').getAttribute('data-since') : '') + ' to ' + (document.getElementById('summary-btn') ? document.getElementById('summary-btn').getAttribute('data-until') : new Date().toLocaleDateString())],
-          ['Generated', new Date().toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' })]
-        ];
+        const summaryBtn = document.getElementById('summary-btn');
+        const pdfBtnEl = document.getElementById('pdf-btn');
+        const cleanDate = (v) => {
+          const s = (v || '').trim();
+          return !s || s === 'null' || s === 'undefined' ? '' : s;
+        };
+        const since = cleanDate((pdfBtnEl && pdfBtnEl.getAttribute('data-since')) || (summaryBtn && summaryBtn.getAttribute('data-since')));
+        const until = cleanDate((pdfBtnEl && pdfBtnEl.getAttribute('data-until')) || (summaryBtn && summaryBtn.getAttribute('data-until')));
+        const meta = [['Prepared for', (window.CLASSY_USER_NAME || 'You')]];
+        if (since || until) meta.push(['Date range', since && until ? (since + ' to ' + until) : (since || until)]);
+        meta.push(['Generated', new Date().toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' })]);
         meta.forEach(([label, value]) => {
           doc.setFont('helvetica', 'bold');
           doc.text(label + ':', margin, y);

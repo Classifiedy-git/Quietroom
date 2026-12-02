@@ -2,6 +2,8 @@
 
 A secure, accessible, responsive, dependency-free PHP/MySQL mental wellness support application designed for shared hosting (InfinityFree, Hostinger, OVH, etc.). No Composer, no build step, no Node runtime — just plain PHP 8.1+ and MySQL.
 
+Demo URL : https://quietroom.byethost7.com
+
 ## Screenshots
 <img width="1235" height="833" alt="Screenshot 2026-12-02 at 7 32 30 PM" src="https://github.com/user-attachments/assets/2bfb0802-1885-40f9-ada9-9239ac50bfe2" />
 <img width="1218" height="833" alt="Screenshot 2026-12-02 at 7 33 23 PM" src="https://github.com/user-attachments/assets/802f9083-2b23-435d-817c-bd6300d0a41a" />
